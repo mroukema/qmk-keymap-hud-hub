@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" data-hud-schema="1" viewBox="0 -50 1403 560" width="1403" height="560">
+  <defs>
+    <style>
+      .title-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #202124; }
+      .subtitle-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #5f6368; }
+      .case-outline { fill: #f4f5f7; stroke: #9aa0a6; stroke-width: 3; stroke-linejoin: round; }
+      .controller { fill: #e8eaed; stroke: #bdc1c6; stroke-width: 1.5; }
+      .keycap { stroke: #3c4043; stroke-width: 2; }
+      .key-alpha { fill: #ffffff; }
+      .key-num { fill: #f8f9fa; }
+      .key-symbol { fill: #f1f3f4; }
+      .key-mod { fill: #e8eaed; }
+      .key-nav { fill: #e6f4ea; stroke: #1e8e3e; }
+      .key-layer { fill: #e8f0fe; stroke: #1967d2; }
+      .key-mouse { fill: #fef7e0; stroke: #ea8600; }
+      .key-trns { fill: #f8f9fa; stroke: #bdc1c6; stroke-dasharray: 3,2; }
+      .key-none { fill: #f1f3f4; stroke: #dadce0; }
+      .key-label { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #202124; text-anchor: middle; dominant-baseline: central; }
+      .key-label-sm { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #202124; text-anchor: middle; dominant-baseline: central; }
+      .key-label-muted { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #9aa0a6; text-anchor: middle; dominant-baseline: central; }
+      .key-sub { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #5f6368; text-anchor: middle; dominant-baseline: central; }
+      .legend-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #3c4043; dominant-baseline: central; }
+    </style>
+  </defs>
+  <g id="header" transform="translate(36, -16)">
+    <text class="title-text" x="0" y="0">Skyline — [RSTHD] Base Layer</text>
+    <text class="subtitle-text" x="0" y="20">Home row: hold R S T H or N A I O for Shift, Ctrl, Alt and Win • ITT(NUMPAD) &amp; ITT(SYMBOLS) tap-toggle layers</text>
+  </g>
+  <path class="case-outline" d="M 333.0,281.1 L 337.1,233.7 A 7.3 7.3 0 0 0 329.8,225.8 L 275.8,225.8 A 7.3 7.3 0 0 0 268.5,233.5 L 270.3,267.9 L 270.5,271.6 L 274.2,342.3 A 7.3 7.3 0 0 1 267.3,350.0 L 210.8,352.9 A 7.3 7.3 0 0 0 210.4,353.0 L 126.9,361.7 L 64.1,368.3 A 7.3 7.3 0 0 1 56.1,361.9 L 36.4,174.9 A 7.3 7.3 0 0 1 42.9,166.9 L 105.7,160.3 L 185.6,151.9 A 7.3 7.3 0 0 0 192.2,144.2 L 189.5,93.1 A 7.3 7.3 0 0 1 196.4,85.4 L 260.3,82.1 A 7.3 7.3 0 0 0 267.2,74.8 L 267.2,43.3 A 7.3 7.3 0 0 1 274.5,36.0 L 331.4,36.0 A 7.3 7.3 0 0 1 338.7,43.3 L 338.7,88.1 A 7.3 7.3 0 0 0 345.4,95.4 L 419.4,101.8 L 484.8,107.4 A 7.3 7.3 0 0 1 491.5,115.3 L 487.0,165.7 A 7.3 7.3 0 0 0 492.8,173.5 L 597.2,195.7 A 7.3 7.3 0 0 1 602.8,204.3 L 579.4,314.3 A 7.3 7.3 0 0 0 584.2,322.7 L 634.6,340.1 A 7.3 7.3 0 0 1 639.1,349.4 L 624.0,393.2 L 623.6,393.1 L 610.5,431.4 A 7.3 7.3 0 0 1 601.2,435.9 L 537.9,414.1 A 7.3 7.3 0 0 0 537.1,413.9 L 466.6,398.9 L 393.9,392.6 L 331.0,387.2 A 7.3 7.3 0 0 1 324.4,379.3 L 332.6,284.8 L 333.0,281.1 Z M 1069.6,281.1 L 1065.4,233.7 A 7.3 7.3 0 0 1 1072.7,225.8 L 1126.8,225.8 A 7.3 7.3 0 0 1 1134.1,233.5 L 1132.3,267.9 L 1132.1,271.6 L 1128.4,342.3 A 7.3 7.3 0 0 0 1135.3,350.0 L 1191.8,352.9 A 7.3 7.3 0 0 1 1192.1,353.0 L 1275.7,361.7 L 1338.5,368.3 A 7.3 7.3 0 0 0 1346.5,361.9 L 1366.1,174.9 A 7.3 7.3 0 0 0 1359.6,166.9 L 1296.8,160.3 L 1216.9,151.9 A 7.3 7.3 0 0 1 1210.4,144.2 L 1213.1,93.1 A 7.3 7.3 0 0 0 1206.2,85.4 L 1142.3,82.1 A 7.3 7.3 0 0 1 1135.4,74.8 L 1135.4,43.3 A 7.3 7.3 0 0 0 1128.1,36.0 L 1071.1,36.0 A 7.3 7.3 0 0 0 1063.8,43.3 L 1063.8,88.1 A 7.3 7.3 0 0 1 1057.2,95.4 L 983.2,101.8 L 917.7,107.4 A 7.3 7.3 0 0 0 911.1,115.3 L 915.5,165.7 A 7.3 7.3 0 0 1 909.7,173.5 L 805.4,195.7 A 7.3 7.3 0 0 0 799.8,204.3 L 823.1,314.3 A 7.3 7.3 0 0 1 818.4,322.7 L 768.0,340.1 A 7.3 7.3 0 0 0 763.5,349.4 L 778.6,393.2 L 778.9,393.1 L 792.1,431.4 A 7.3 7.3 0 0 0 801.4,435.9 L 864.6,414.1 A 7.3 7.3 0 0 1 865.5,413.9 L 935.9,398.9 L 1008.6,392.6 L 1071.5,387.2 A 7.3 7.3 0 0 0 1078.2,379.3 L 1069.9,284.8 L 1069.6,281.1 Z" />
+  <g id="controllers">
+    <rect class="controller" x="-33" y="-58" width="66" height="116" rx="5" transform="translate(537.2, 249.4) rotate(12)" />
+    <rect class="controller" x="-33" y="-58" width="66" height="116" rx="5" transform="translate(865.3, 249.4) rotate(-12)" />
+  </g>
+  <g id="layer-display" data-flow="bottom-up">
+    <rect x="645.3" y="36" width="112" height="230" fill="none" />
+  </g>
+  <g id="lock-display" data-flow="top-down" data-align="start">
+    <rect x="645.3" y="290" width="112" height="146" fill="none" />
+  </g>
+  <g id="legend-display" data-flow="top-down">
+    <rect x="1387" y="56" width="300" height="350" fill="none" />
+  </g>
+  <g id="keys">
+    <g id="key-00" data-side="L" data-kc="KC_TAB" transform="translate(76.0, 209.3) rotate(-6)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Tab</text>
+    </g>
+    <g id="key-01" data-side="L" data-kc="KC_SLGV" transform="translate(143.8, 191.1) rotate(-6)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">`</text>
+      <text class="key-label" x="0" y="7">/</text>
+    </g>
+    <g id="key-02" data-side="L" data-kc="KC_C" transform="translate(226.5, 116.7) rotate(-3)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">C</text>
+    </g>
+    <g id="key-03" data-side="L" data-kc="KC_Y" transform="translate(302.9, 68.9) rotate(0)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Y</text>
+    </g>
+    <g id="key-04" data-side="L" data-kc="KC_F" transform="translate(381.9, 131.5) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">F</text>
+    </g>
+    <g id="key-05" data-side="L" data-kc="KC_K" transform="translate(450.1, 148.3) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">K</text>
+    </g>
+    <g id="key-06" data-side="R" data-kc="KC_Z" transform="translate(952.4, 148.3) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Z</text>
+    </g>
+    <g id="key-07" data-side="R" data-kc="KC_L" transform="translate(1020.6, 131.5) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">L</text>
+    </g>
+    <g id="key-08" data-side="R" data-kc="KC_CMQM" transform="translate(1099.6, 68.9) rotate(0)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">?</text>
+      <text class="key-label" x="0" y="7">,</text>
+    </g>
+    <g id="key-09" data-side="R" data-kc="KC_SCLN" transform="translate(1176.0, 116.7) rotate(3)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">:</text>
+      <text class="key-label" x="0" y="7">;</text>
+    </g>
+    <g id="key-10" data-side="R" data-kc="KC_QUOT" transform="translate(1258.7, 191.1) rotate(6)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">"</text>
+      <text class="key-label" x="0" y="7">'</text>
+    </g>
+    <g id="key-11" data-side="R" data-kc="KC_EQUAL" transform="translate(1326.6, 209.3) rotate(6)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">+</text>
+      <text class="key-label" x="0" y="7">=</text>
+    </g>
+    <g id="key-12" data-side="L" data-kc="KC_ESC" transform="translate(82.5, 271.0) rotate(-6)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Esc</text>
+    </g>
+    <g id="key-13" data-side="L" data-kc="HM_R" transform="translate(150.3, 252.9) rotate(-6)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Shift</text>
+      <text class="key-label" x="0" y="7">R</text>
+    </g>
+    <g id="key-14" data-side="L" data-kc="HM_S" transform="translate(229.8, 178.7) rotate(-3)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Ctrl</text>
+      <text class="key-label" x="0" y="7">S</text>
+    </g>
+    <g id="key-15" data-side="L" data-kc="HM_T" transform="translate(302.9, 130.9) rotate(0)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Alt</text>
+      <text class="key-label" x="0" y="7">T</text>
+    </g>
+    <g id="key-16" data-side="L" data-kc="HM_H" transform="translate(376.5, 193.3) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Win</text>
+      <text class="key-label" x="0" y="7">H</text>
+    </g>
+    <g id="key-17" data-side="L" data-kc="KC_D" transform="translate(444.7, 210.1) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">D</text>
+    </g>
+    <g id="key-18" data-side="R" data-kc="KC_M" transform="translate(957.9, 210.1) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">M</text>
+    </g>
+    <g id="key-19" data-side="R" data-kc="HM_N" transform="translate(1026.0, 193.3) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Win</text>
+      <text class="key-label" x="0" y="7">N</text>
+    </g>
+    <g id="key-20" data-side="R" data-kc="HM_A" transform="translate(1099.6, 130.9) rotate(-0)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Alt</text>
+      <text class="key-label" x="0" y="7">A</text>
+    </g>
+    <g id="key-21" data-side="R" data-kc="HM_I" transform="translate(1172.8, 178.7) rotate(3)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Ctrl</text>
+      <text class="key-label" x="0" y="7">I</text>
+    </g>
+    <g id="key-22" data-side="R" data-kc="HM_O" transform="translate(1252.2, 252.9) rotate(6)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Shift</text>
+      <text class="key-label" x="0" y="7">O</text>
+    </g>
+    <g id="key-23" data-side="R" data-kc="KC_MINS" transform="translate(1320.1, 271.0) rotate(6)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">_</text>
+      <text class="key-label" x="0" y="7">-</text>
+    </g>
+    <g id="key-24" data-side="L" data-kc="KC_LSFT" transform="translate(89.0, 332.7) rotate(-6)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Shift</text>
+    </g>
+    <g id="key-25" data-side="L" data-kc="KC_J" transform="translate(156.8, 314.6) rotate(-6)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">J</text>
+    </g>
+    <g id="key-26" data-side="L" data-kc="KC_V" transform="translate(233.0, 240.7) rotate(-3)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">V</text>
+    </g>
+    <g id="key-27" data-side="L" data-kc="KC_G" transform="translate(302.9, 193.0) rotate(0)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">G</text>
+    </g>
+    <g id="key-28" data-side="L" data-kc="KC_P" transform="translate(371.1, 255.2) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">P</text>
+    </g>
+    <g id="key-29" data-side="L" data-kc="KC_B" transform="translate(439.3, 271.9) rotate(5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">B</text>
+    </g>
+    <g id="key-30" data-side="R" data-kc="KC_X" transform="translate(963.3, 271.9) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">X</text>
+    </g>
+    <g id="key-31" data-side="R" data-kc="KC_W" transform="translate(1031.4, 255.2) rotate(-5)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">W</text>
+    </g>
+    <g id="key-32" data-side="R" data-kc="KC_DTEX" transform="translate(1099.6, 193.0) rotate(0)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">!</text>
+      <text class="key-label" x="0" y="7">.</text>
+    </g>
+    <g id="key-33" data-side="R" data-kc="KC_U" transform="translate(1169.5, 240.7) rotate(3)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">U</text>
+    </g>
+    <g id="key-34" data-side="R" data-kc="KC_Q" transform="translate(1245.8, 314.6) rotate(6)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Q</text>
+    </g>
+    <g id="key-35" data-side="R" data-kc="KC_BSLS" transform="translate(1313.6, 332.7) rotate(6)">
+      <rect class="keycap key-symbol" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="shifted">|</text>
+      <text class="key-label" x="0" y="7">\</text>
+    </g>
+    <g id="key-36" data-side="L" data-kc="KC_LCTL" transform="translate(236.3, 302.6) rotate(-3)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Ctrl</text>
+    </g>
+    <g id="key-37" data-side="L" data-kc="KC_ENTER" transform="translate(365.7, 317.0) rotate(5)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Enter</text>
+    </g>
+    <g id="key-38" data-side="L" data-kc="KC_BSPC" transform="translate(431.3, 362.8) rotate(5)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Bksp</text>
+    </g>
+    <g id="key-39" data-side="L" data-kc="KC_E" transform="translate(507.0, 373.9) rotate(12)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">E</text>
+    </g>
+    <g id="key-40" data-side="L" data-kc="ITT(NUMPAD)" transform="translate(580.8, 394.1) rotate(19)">
+      <rect class="keycap key-layer" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">ITT</text>
+      <text class="key-label" x="0" y="7">NUM</text>
+    </g>
+    <g id="key-41" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(821.7, 394.1) rotate(-19)">
+      <rect class="keycap key-layer" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">ITT</text>
+      <text class="key-label" x="0" y="7">SYM</text>
+    </g>
+    <g id="key-42" data-side="R" data-kc="KC_SPC" transform="translate(895.5, 373.9) rotate(-12)">
+      <rect class="keycap key-alpha" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Space</text>
+    </g>
+    <g id="key-43" data-side="R" data-kc="KC_DEL" transform="translate(971.2, 362.8) rotate(-5)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label" x="0" y="0">Del</text>
+    </g>
+    <g id="key-44" data-side="R" data-kc="KC_ENTER" transform="translate(1036.8, 317.0) rotate(-5)">
+      <rect class="keycap key-mod" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Enter</text>
+    </g>
+    <g id="key-45" data-side="R" data-kc="TO_DEFAULT" transform="translate(1166.3, 302.6) rotate(3)">
+      <rect class="keycap key-layer" x="-31.0" y="-28.0" width="62.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">TO</text>
+      <text class="key-label" x="0" y="7">Def</text>
+    </g>
+  </g>
+  <g id="legend" transform="translate(36, 480)">
+    <rect class="keycap key-alpha" x="0" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="22" y="0">Alpha / Space</text>
+    <rect class="keycap key-num" x="120" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="142" y="0">Numbers / F-Keys</text>
+    <rect class="keycap key-symbol" x="255" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="277" y="0">Symbols</text>
+    <rect class="keycap key-mod" x="345" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="367" y="0">Mods / Media / Macro</text>
+    <rect class="keycap key-nav" x="505" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="527" y="0">Navigation</text>
+    <rect class="keycap key-layer" x="605" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="627" y="0">Layer</text>
+    <rect class="keycap key-mouse" x="680" y="-8" width="16" height="16" rx="3" />
+    <text class="legend-text" x="702" y="0">Mouse</text>
+  </g>
+</svg>

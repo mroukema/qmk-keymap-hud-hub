@@ -1,5 +1,5 @@
 #!/bin/sh
-# Stops a push if the app can't read a keyboard, or if the Chrumm drawings don't match the keymap in
+# Stops a push if the app can't read a keyboard, or if the drawings don't match the keymap in
 # qmk_userspace, which has that check. Turn it on once per clone: git config core.hooksPath .githooks
 cd "$(dirname "$0")/.." || exit 0
 if command -v node >/dev/null; then

@@ -6,6 +6,7 @@ The keyboards that [QMK Keymap HUD](https://github.com/mroukema/qmk-keymap-hud) 
 | --- | --- |
 | Chrumm v2.1 | [`keyboards/chrumm-trackball/v2.1`](keyboards/chrumm-trackball/v2.1) |
 | Chrumm v2.2 | [`keyboards/chrumm-trackball/v2.2`](keyboards/chrumm-trackball/v2.2) |
+| Skyline | [`keyboards/skyline`](keyboards/skyline) |
 
 The drawings show the keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). For another keymap on the same board, copy its folder and change the drawings.
 
@@ -27,7 +28,7 @@ node tools/check-keyboards.mjs
 
 It needs Node.js 22, and names the file and the key of every mistake. `tools/check-keyboards.mjs` is made by `npm run check-script` in the app's repo, so don't edit it here.
 
-The Chrumm drawings must also match the keymap. [The check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md) does that. To run both before each push, run `git config core.hooksPath .githooks` once in your clone.
+The drawings must also match the keymap. [The check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md) does that. To run both before each push, run `git config core.hooksPath .githooks` once in your clone.
 
 ## License
 
