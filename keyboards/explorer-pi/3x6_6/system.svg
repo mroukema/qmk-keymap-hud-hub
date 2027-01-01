@@ -193,9 +193,10 @@
       <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
       <text class="key-label-sm" x="0" y="0">RCtrl</text>
     </g>
-    <g id="key-36" data-side="L" data-kc="KC_LSFT" transform="translate(231.0, 325.0)">
-      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
-      <text class="key-label-sm" x="0" y="0">Shift</text>
+    <g id="key-36" data-side="L" data-kc="MS_BTN3" transform="translate(231.0, 325.0)">
+      <rect class="keycap key-mouse" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Mid</text>
+      <text class="key-label-sm" x="0" y="7">Btn 3</text>
     </g>
     <g id="key-37" data-side="L" data-kc="KC_BSPC" transform="translate(299.0, 325.0)">
       <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
@@ -222,27 +223,26 @@
       <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">Del</text>
     </g>
-    <g id="key-43" data-side="R" data-kc="KC_RSFT" transform="translate(877.0, 325.0)">
-      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
-      <text class="key-label-sm" x="0" y="0">Shift</text>
-    </g>
-    <g id="key-44" data-side="L" data-kc="MS_BTN3" transform="translate(299.0, 393.0)">
-      <rect class="keycap key-mouse" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">Mid</text>
-      <text class="key-label-sm" x="0" y="7">Btn 3</text>
-    </g>
-    <g id="key-45" data-side="L" data-kc="KC_ENTER" transform="translate(367.0, 393.0)">
-      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
-      <text class="key-label-sm" x="0" y="0">Enter</text>
-    </g>
-    <g id="key-46" data-side="R" data-kc="KC_ENTER" transform="translate(741.0, 393.0)">
-      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
-      <text class="key-label-sm" x="0" y="0">Enter</text>
-    </g>
-    <g id="key-47" data-side="R" data-kc="TD(ENTER_GAMING)" transform="translate(809.0, 393.0)">
+    <g id="key-43" data-side="R" data-kc="TD(ENTER_GAMING)" transform="translate(877.0, 325.0)">
       <rect class="keycap key-layer" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
       <text class="key-sub" x="0" y="-12" data-label="small">TD</text>
       <text class="key-label-sm" x="0" y="7">GAME</text>
+    </g>
+    <g id="key-44" data-side="L" data-kc="KC_ENTER" transform="translate(299.0, 393.0)">
+      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Enter</text>
+    </g>
+    <g id="key-45" data-side="L" data-kc="KC_LSFT" transform="translate(367.0, 393.0)">
+      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Shift</text>
+    </g>
+    <g id="key-46" data-side="R" data-kc="KC_RSFT" transform="translate(741.0, 393.0)">
+      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Shift</text>
+    </g>
+    <g id="key-47" data-side="R" data-kc="KC_ENTER" transform="translate(809.0, 393.0)">
+      <rect class="keycap key-mod" x="-31" y="-31" width="62" height="62" rx="6" ry="6" />
+      <text class="key-label-sm" x="0" y="0">Enter</text>
     </g>
   </g>
   <g id="legend" transform="translate(36, 471)">
