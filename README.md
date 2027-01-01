@@ -7,6 +7,7 @@ The keyboards that [QMK Keymap HUD](https://github.com/mroukema/qmk-keymap-hud) 
 | Chrumm v2.1 | [`keyboards/chrumm-trackball/v2.1`](keyboards/chrumm-trackball/v2.1) |
 | Chrumm v2.2 | [`keyboards/chrumm-trackball/v2.2`](keyboards/chrumm-trackball/v2.2) |
 | Skyline | [`keyboards/skyline`](keyboards/skyline) |
+| Explorer Pi, 48 keys | [`keyboards/explorer-pi/3x6_6`](keyboards/explorer-pi/3x6_6) |
 
 The drawings show the keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). For another keymap on the same board, copy its folder and change the drawings.
 
