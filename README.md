@@ -28,3 +28,9 @@ node tools/check-keyboards.mjs
 It needs Node.js 22, and names the file and the key of every mistake. `tools/check-keyboards.mjs` is made by `npm run check-script` in the app's repo, so don't edit it here.
 
 The Chrumm drawings must also match the keymap. [The check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md) does that. To run both before each push, run `git config core.hooksPath .githooks` once in your clone.
+
+## License
+
+Copyright 2026-2027 Mark Roukema. The drawings and the rest of this repo are under the GNU General Public License, [version 2](LICENSE) or, at your option, any later version. It comes without any warranty.
+
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) has the license of the one part by others, the XML reader inside `tools/check-keyboards.mjs`.
