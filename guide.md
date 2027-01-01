@@ -163,7 +163,7 @@ This part is optional too. The floating window puts its resize handles just insi
 - `closeUp`, the part of the drawing to show in the floating window, as an SVG view box. Fit it closely around the board, so that you can resize the window by the board's edges. Leave it out to show all of it. The floating window also hides the parts named `header` and `legend`.
 - `legend`, where the part named `legend` is, as an SVG view box. The app centers the legend below the board at that height. The floating window shows it as a row of its own, because it would be too small to read in the drawing. Without this, the legend stays where it is drawn, and the floating window has none. A board with a [legend display](#legend-display) doesn't need this.
 - `layerNamesCenter`, the x in the drawing that the rows of layer names and locks above the board are centered on. Leave it out for the middle of `closeUp`. Set it if the halves of the board are not equally wide, as on the Chrumm, where the names belong above the trackball.
-- `shiftKeycodes`, the keycodes of the Shift keys. Leave it out for `KC_LSFT` and `KC_RSFT`.
+- `shiftKeycodes`, which most keyboards don't need. The app knows `KC_LSFT` and `KC_RSFT`, and shows the [`shifted` labels](#key-labels) while you hold one. If another key is your Shift, such as `LSFT_T(KC_A)`, list the keycodes of all your Shift keys here, as they are in `data-kc`. The list replaces the usual two. The labels themselves are only in the drawings.
 - `defaultLayer` and `layers`, with QMK's layer numbers
 - `transparentKeycodes`, the keycodes that fall through, including any aliases
 - `matrix`, the `[row, column]` of each key in `LAYOUT` order, from the `matrix` fields in QMK's `keyboard.json`
