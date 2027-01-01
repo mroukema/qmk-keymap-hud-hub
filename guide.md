@@ -136,7 +136,7 @@ This part is optional too. The floating window puts its resize handles just insi
 `keyboard.json` holds:
 
 - `format`, the version of this format, which is 1. An app that is too old for it says so.
-- `id`, its name for the app, made of letters, digits, dots, dashes and underscores. It must be the only one in the repo with that id. Pick one and keep it, because the app stores the key colors that somebody chose under it.
+- `id`, its name for the app, made of letters, digits, dots, dashes and underscores. It must be the only one in the repo with that id. Pick one and keep it, because the app stores the key colors that somebody chose under it. Firmware with the HUD can report it as its `HUD_BOARD_ID`, if it has at most 19 characters. That decides between two keyboards with the same USB ids and version, such as two keymaps for one board.
 - `name`, the name that people see
 - `device`, to recognise the keyboard when it connects: its USB ids, the version its firmware reports, and its pairing keys in words. Leave it out if there is only a drawing.
 - `closeUp`, the part of the drawing to show in the floating window, as an SVG view box. Fit it closely around the board, so that you can resize the window by the board's edges. Leave it out to show all of it. The floating window also hides the parts named `header` and `legend`.

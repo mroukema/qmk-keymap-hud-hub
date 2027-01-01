@@ -26,3 +26,5 @@ node tools/check-keyboards.mjs
 ```
 
 It needs Node.js 22, and names the file and the key of every mistake. `tools/check-keyboards.mjs` is made by `npm run check-script` in the app's repo, so don't edit it here.
+
+The Chrumm drawings must also match the keymap. [The check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md) does that. To run both before each push, run `git config core.hooksPath .githooks` once in your clone.
