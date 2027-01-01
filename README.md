@@ -7,7 +7,7 @@ The keyboards that [QMK Keymap HUD](https://github.com/mroukema/qmk-keymap-hud) 
 | Chrumm v2.1 | [`keyboards/chrumm-trackball/v2.1`](keyboards/chrumm-trackball/v2.1) |
 | Chrumm v2.2 | [`keyboards/chrumm-trackball/v2.2`](keyboards/chrumm-trackball/v2.2) |
 
-The drawings show Mark's keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). For another keymap on the same board, copy its folder and change the drawings.
+The drawings show the keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). For another keymap on the same board, copy its folder and change the drawings.
 
 ## Make your own
 
