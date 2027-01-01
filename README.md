@@ -1,0 +1,28 @@
+# Keyboards for QMK Keymap HUD
+
+The keyboards that [QMK Keymap HUD](https://github.com/mroukema/qmk-keymap-hud) shows. The app starts with this repo, and can also use another one, a folder or a zip.
+
+| Keyboard | Folder |
+| --- | --- |
+| Chrumm v2.1 | [`keyboards/chrumm-trackball/chrumm-v2.1`](keyboards/chrumm-trackball/chrumm-v2.1) |
+| Chrumm v2.2 | [`keyboards/chrumm-trackball/chrumm-v2.2`](keyboards/chrumm-trackball/chrumm-v2.2) |
+
+The drawings show Mark's keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). For another keymap on the same board, copy its folder and change the drawings.
+
+## Make your own
+
+1. Make a folder with a `keyboard.json` and one SVG per layer. The [guide](guide.md) has all the details.
+2. In the app's menu, choose that folder under **Keyboards**. It shows your changes as you save them.
+3. To share it, put it in a public GitHub repo. Others then type `owner/name` under **Keyboards**.
+
+A repo can have keyboards in any folders. A folder that groups related ones, such as `chrumm-trackball`, is only for tidiness.
+
+## Check
+
+GitHub runs the app's own reader on every push. To run it here:
+
+```sh
+node tools/check-keyboards.mjs
+```
+
+It needs Node.js 22, and names the file and the key of every mistake. `tools/check-keyboards.mjs` is made by `npm run check-script` in the app's repo, so don't edit it here.
