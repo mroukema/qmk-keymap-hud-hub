@@ -1,6 +1,6 @@
 # Make a keyboard
 
-A keyboard is a folder with a `keyboard.json` and one SVG per layer. [`keyboards/chrumm-trackball/chrumm-v2.1`](keyboards/chrumm-trackball/chrumm-v2.1) is an example.
+A keyboard is a folder with a `keyboard.json` and one SVG per layer. [`keyboards/chrumm-trackball/v2.1`](keyboards/chrumm-trackball/v2.1) is an example.
 
 The quickest way to work on one is to choose its folder in the app, under **Keyboards** in the menu. The app reads it again every time you save.
 
