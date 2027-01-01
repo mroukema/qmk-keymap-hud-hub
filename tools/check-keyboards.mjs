@@ -7672,6 +7672,22 @@ const inGroups = (groups, nodes) => groups.reduceRight((children, attributes) =>
 	attributes,
 	children
 }], nodes);
+// reader/schema.mjs
+const ATTRIBUTE = "data-hud-schema";
+const KNOWN = ["1"];
+const schemaOf = (root) => root.getAttribute("data-hud-schema")?.trim() || void 0;
+const shorten = (text) => text.length > 20 ? `${text.slice(0, 20)}…` : text;
+const understood = `this app knows version ${KNOWN.join(", ")}`;
+const listOf = (files) => files.length > 3 ? `${files.slice(0, 2).join(", ")} and ${files.length - 2} more` : files.join(", ");
+function schemaWarnings(schemas) {
+	const files = /* @__PURE__ */ new Map();
+	for (const [file, schema] of schemas) if (!KNOWN.includes(schema)) files.set(schema, [...files.get(schema) ?? [], file]);
+	return [...files].map(([schema, names]) => schema === void 0 ? `${listOf(names)}: no schema version, so read as version 1. Add ${ATTRIBUTE}="1" to the <svg> element.` : `${listOf(names)}: schema version ${shorten(schema)}, but ${understood}. Shown anyway, so parts may be missing or wrong.`);
+}
+function schemaHint(schemas) {
+	const unknown = [...new Set(schemas.values())].filter((schema) => schema !== void 0 && !KNOWN.includes(schema));
+	return unknown.length === 0 ? "" : `. This may be because it uses schema version ${unknown.map(shorten).join(", ")}, and ${understood}`;
+}
 // reader/keyboards.mjs
 const STRENGTH = "clamp(0, (hypot(a, b) - 0.05) * 10, 1)";
 const TINT = `(1.5 - 0.5 * ${STRENGTH})`;
@@ -8159,8 +8175,9 @@ function middleOf(node) {
 	].every(Number.isFinite) || width <= 0 || height <= 0) throw new Error("the keycap needs a width and height, in plain numbers");
 	return [round(x + width / 2), round(y + height / 2)];
 }
-function readDrawing(source) {
+function readDrawing(source, noteSchema = () => {}) {
 	const root = parseSvg(source);
+	noteSchema(schemaOf(root));
 	rejectOldFlow(root);
 	const viewBox = readViewBox(root);
 	const style = stylesOf(root);
@@ -8184,11 +8201,11 @@ function readDrawing(source) {
 }
 const withoutLayout = (css) => css.replace(/\/\*[^]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,>]) ?/g, "$1").replace(/;}/g, "}").trim();
 const isSamePlace = (one, other) => one.every((value, i) => Math.abs(value - other[i]) < (i < 4 ? .001 : .05));
-function buildKeyboard(definition, readFile) {
+function buildKeyboard(definition, readFile, schemas = /* @__PURE__ */ new Map()) {
 	const { layers, matrix, device, ...rest } = definition;
 	const drawings = layers.map((layer) => ({
 		layer,
-		drawing: inside(layer.drawing, () => readDrawing(readFile(layer.drawing)))
+		drawing: inside(layer.drawing, () => readDrawing(readFile(layer.drawing), (schema) => schemas.set(layer.drawing, schema)))
 	}));
 	const first = drawings[0].drawing;
 	for (const { layer, drawing } of drawings) {
@@ -8271,10 +8288,11 @@ function readKeyboards(files) {
 			return text;
 		};
 		let id;
+		const schemas = /* @__PURE__ */ new Map();
 		try {
 			const definition = readDefinition(readFile(DEFINITION));
 			({id} = definition);
-			const keyboard = buildKeyboard(definition, readFile);
+			const keyboard = buildKeyboard(definition, readFile, schemas);
 			const device = definition.device && deviceEntry(definition);
 			const other = keyboards.find((known) => known.id === id);
 			if (other) throw new Error(`keyboard.json: ${other.folder || "another folder"} has a keyboard with the id ${id} too`);
@@ -8283,13 +8301,14 @@ function readKeyboards(files) {
 				id,
 				name: definition.name,
 				keyboard,
-				device
+				device,
+				warnings: schemaWarnings(schemas)
 			});
 		} catch (error) {
 			problems.push({
 				folder,
 				...id && { id },
-				message: error.message
+				message: error.message + schemaHint(schemas)
 			});
 		}
 	}
@@ -8300,14 +8319,18 @@ function readKeyboards(files) {
 }
 // reader/check.mjs
 const { keyboards, problems } = readKeyboards(filesInFolder(process.argv[2] ?? "."));
-for (const { folder, keyboard } of keyboards) {
+for (const { folder, keyboard, warnings } of keyboards) {
+	for (const message of warnings) problems.push({
+		folder,
+		message
+	});
 	const used = new Set(keyboard.layers.flatMap(({ keys }) => keys.map(({ keycode }) => keycode)));
 	for (const keycode of Object.keys(keyboard.layerActions)) if (!used.has(keycode)) problems.push({
 		folder,
 		message: `keyboard.json: layerActions has ${keycode}, which is on no key`
 	});
 }
-for (const { name, folder } of keyboards) console.log(`OK     ${name} (${folder || "./"})`);
+for (const { name, folder } of keyboards.filter((known) => !problems.some((problem) => problem.folder === known.folder))) console.log(`OK     ${name} (${folder || "./"})`);
 for (const { folder, message } of problems) console.error(`ERROR  ${folder || "./"}${message}`);
 if (keyboards.length + problems.length === 0) console.error("There is no keyboard.json here or in a folder inside.");
 if (problems.length > 0 || keyboards.length === 0) process.exitCode = 1;

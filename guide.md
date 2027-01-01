@@ -6,6 +6,12 @@ The quickest way to work on one is to choose its folder in the app, under **Keyb
 
 ## Drawings
 
+Start each drawing with its [schema version](#schema-version):
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" data-hud-schema="1" viewBox="0 0 1458 836">
+```
+
 The app finds everything by its tags, and not by where it is in the file:
 
 | What | How it is tagged |
@@ -28,6 +34,21 @@ The app finds everything by its tags, and not by where it is in the file:
 Centre each label on its `x` and `y` and set its `font-size` in `px`, such as with a class. The [font size option](https://github.com/mroukema/qmk-keymap-hud#options) needs both, and a `rect` as the shape, to keep bigger labels inside their keys. A part named `legend` holds the same shapes in a row, each followed by its text.
 
 Draw the outline of the board as one `path`. The floating window is transparent outside it. Without one, the window shows the whole drawing on a plain background.
+
+## Schema version
+
+`data-hud-schema` on the `<svg>` element says which version of this guide's rules for drawings the SVG follows. The version is now 1.
+
+- If the app doesn't know the version, it reads the drawing anyway and shows a warning under **Show keyboards** in its menu. Parts may then be missing or wrong. If the drawing can't be read at all, the message says that the version may be why.
+- Without a version, the app reads the drawing as version 1, and warns too.
+- The version makes no difference to what a drawing may hold. Scripts, links and the like are always refused.
+- `check-keyboards.mjs` counts these warnings as mistakes, so that a drawing here always has a version that the app knows.
+
+### When the version goes up
+
+It is a whole number. It goes up when an app that only knows the old version would refuse a correct new drawing or show it wrong, or when an old drawing would get another meaning. Examples are a tag that gets another name, a new value for `data-label`, and a default that changes.
+
+It stays the same for what an older app can leave out without harm, such as a new optional attribute, and for any change to the app that needs nothing from the drawings. The version of `keyboard.json` is its own [`format`](#keyboardjson).
 
 ## Key labels
 
